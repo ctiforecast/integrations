@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://ctiforecast.com/en/security
+    about: Please report security issues privately to security@ctiforecast.com, not in a public issue.
+  - name: Report a false positive in the data
+    url: https://ctiforecast.com/en/legal-notice#report-error
+    about: See our legal notice page to report a wrong IP, domain or hash in the feeds.
+  - name: Account, billing or sales question
+    url: https://ctiforecast.com/en/contact
+    about: Write to the CTI Forecast team.
