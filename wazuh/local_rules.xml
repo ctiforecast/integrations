@@ -1,0 +1,8 @@
+<!-- Add to /var/ossec/etc/rules/local_rules.xml -->
+<group name="cti_forecast,">
+  <rule id="100900" level="10">
+    <if_group>web|sshd|firewall</if_group>
+    <list field="srcip" lookup="address_match_key">etc/lists/cti-forecast-ip</list>
+    <description>CTI Forecast: known malicious IP ($(srcip))</description>
+  </rule>
+</group>
